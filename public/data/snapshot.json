@@ -1,57 +1,57 @@
 {
-  "generated_at": "2026-12-13T22:43:32Z",
-  "btc_price": 46947.14,
+  "generated_at": "2026-12-15T03:24:23Z",
+  "btc_price": 45335.5,
   "total_btc_tracked": 551496,
   "rows": [
     {
       "ticker": "MSTR",
       "name": "Strategy Inc.",
       "brand_color": "#f97316",
-      "price": 60.16,
-      "mnav": 1.2242,
-      "premium_pct": 22.42,
+      "price": 59.05,
+      "mnav": 1.2443,
+      "premium_pct": 24.43,
       "btc_holdings": 450200,
-      "corr_30d": 0.7913
+      "corr_30d": 0.8054
     },
     {
       "ticker": "MTPLF",
       "name": "Metaplanet Inc.",
       "brand_color": "#22c55e",
-      "price": 0.76,
-      "mnav": 0.677,
-      "premium_pct": -32.3,
+      "price": 0.79,
+      "mnav": 0.725,
+      "premium_pct": -27.5,
       "btc_holdings": 30100,
-      "corr_30d": 0.6453
+      "corr_30d": 0.6494
     },
     {
       "ticker": "MARA",
       "name": "MARA Holdings",
       "brand_color": "#3b82f6",
-      "price": 4.64,
-      "mnav": 0.7814,
-      "premium_pct": -21.86,
+      "price": 4.38,
+      "mnav": 0.7638,
+      "premium_pct": -23.62,
       "btc_holdings": 49000,
-      "corr_30d": 0.6049
+      "corr_30d": 0.6151
     },
     {
       "ticker": "SMLR",
       "name": "Strive (ex-Semler Scientific)",
       "brand_color": "#a855f7",
-      "price": 8.58,
-      "mnav": 4.6537,
-      "premium_pct": 365.37,
+      "price": 8.34,
+      "mnav": 4.6844,
+      "premium_pct": 368.44,
       "btc_holdings": 5021,
-      "corr_30d": 0.7666
+      "corr_30d": 0.7879
     },
     {
       "ticker": "RIOT",
       "name": "Riot Platforms",
       "brand_color": "#ef4444",
-      "price": 16.47,
-      "mnav": 7.6636,
-      "premium_pct": 666.36,
+      "price": 16.17,
+      "mnav": 7.7915,
+      "premium_pct": 679.15,
       "btc_holdings": 17175,
-      "corr_30d": 0.4896
+      "corr_30d": 0.5132
     }
   ]
 }
