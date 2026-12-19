@@ -5,18 +5,6 @@
   "brand_color": "#f97316",
   "series": [
     {
-      "date": "2025-12-18",
-      "close": 158.24,
-      "market_cap": 45785898372.46,
-      "shares_outstanding": 289344646,
-      "btc_holdings": 449900,
-      "btc_price": 85450.18,
-      "mnav": 1.191,
-      "premium_pct": 19.1,
-      "btc_per_kshares": 1.554893,
-      "corr_30d": null
-    },
-    {
       "date": "2025-12-19",
       "close": 164.82,
       "market_cap": 47689786672.94,
@@ -362,7 +350,7 @@
       "mnav": 1.1412,
       "premium_pct": 14.12,
       "btc_per_kshares": 1.555239,
-      "corr_30d": 0.7946
+      "corr_30d": null
     },
     {
       "date": "2026-02-03",
@@ -374,7 +362,7 @@
       "mnav": 1.133,
       "premium_pct": 13.3,
       "btc_per_kshares": 1.555239,
-      "corr_30d": 0.8025
+      "corr_30d": 0.7926
     },
     {
       "date": "2026-02-04",
@@ -3010,24 +2998,36 @@
       "market_cap": 25615203780.04,
       "shares_outstanding": 435632723,
       "btc_holdings": 450200,
-      "btc_price": 43877.44,
-      "mnav": 1.2967,
-      "premium_pct": 29.67,
+      "btc_price": 44773.93,
+      "mnav": 1.2708,
+      "premium_pct": 27.08,
       "btc_per_kshares": 1.033439,
-      "corr_30d": 0.7544
+      "corr_30d": 0.7787
+    },
+    {
+      "date": "2026-12-18",
+      "close": 59.15,
+      "market_cap": 25767676230.17,
+      "shares_outstanding": 435632723,
+      "btc_holdings": 450200,
+      "btc_price": 47172.96,
+      "mnav": 1.2133,
+      "premium_pct": 21.33,
+      "btc_per_kshares": 1.033439,
+      "corr_30d": 0.7635
     }
   ],
   "latest": {
-    "date": "2026-12-17",
-    "close": 58.8,
-    "market_cap": 25615203780.04,
+    "date": "2026-12-18",
+    "close": 59.15,
+    "market_cap": 25767676230.17,
     "shares_outstanding": 435632723,
     "btc_holdings": 450200,
-    "btc_price": 43877.44,
-    "mnav": 1.2967,
-    "premium_pct": 29.67,
+    "btc_price": 47172.96,
+    "mnav": 1.2133,
+    "premium_pct": 21.33,
     "btc_per_kshares": 1.033439,
-    "corr_30d": 0.7544
+    "corr_30d": 0.7635
   },
-  "last_updated": "2026-12-18T13:43:35Z"
+  "last_updated": "2026-12-19T13:02:22Z"
 }

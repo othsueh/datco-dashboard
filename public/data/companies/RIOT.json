@@ -5,18 +5,6 @@
   "brand_color": "#ef4444",
   "series": [
     {
-      "date": "2025-12-18",
-      "close": 13.38,
-      "market_cap": 5072703903.01,
-      "shares_outstanding": 379125849,
-      "btc_holdings": 17050,
-      "btc_price": 85450.18,
-      "mnav": 3.4818,
-      "premium_pct": 248.18,
-      "btc_per_kshares": 0.044972,
-      "corr_30d": null
-    },
-    {
       "date": "2025-12-19",
       "close": 14.5,
       "market_cap": 5497324810.5,
@@ -362,7 +350,7 @@
       "mnav": 4.31,
       "premium_pct": 331.0,
       "btc_per_kshares": 0.045183,
-      "corr_30d": 0.4452
+      "corr_30d": null
     },
     {
       "date": "2026-02-03",
@@ -374,7 +362,7 @@
       "mnav": 4.4892,
       "premium_pct": 348.92,
       "btc_per_kshares": 0.045183,
-      "corr_30d": 0.435
+      "corr_30d": 0.3966
     },
     {
       "date": "2026-02-04",
@@ -3010,24 +2998,36 @@
       "market_cap": 6573223238.55,
       "shares_outstanding": 375183965,
       "btc_holdings": 17175,
-      "btc_price": 43877.44,
-      "mnav": 8.7225,
-      "premium_pct": 772.25,
+      "btc_price": 44773.93,
+      "mnav": 8.5478,
+      "premium_pct": 754.78,
       "btc_per_kshares": 0.045778,
-      "corr_30d": 0.5242
+      "corr_30d": 0.531
+    },
+    {
+      "date": "2026-12-18",
+      "close": 18.39,
+      "market_cap": 6899632887.36,
+      "shares_outstanding": 375183965,
+      "btc_holdings": 17175,
+      "btc_price": 47172.96,
+      "mnav": 8.516,
+      "premium_pct": 751.6,
+      "btc_per_kshares": 0.045778,
+      "corr_30d": 0.5325
     }
   ],
   "latest": {
-    "date": "2026-12-17",
-    "close": 17.52,
-    "market_cap": 6573223238.55,
+    "date": "2026-12-18",
+    "close": 18.39,
+    "market_cap": 6899632887.36,
     "shares_outstanding": 375183965,
     "btc_holdings": 17175,
-    "btc_price": 43877.44,
-    "mnav": 8.7225,
-    "premium_pct": 772.25,
+    "btc_price": 47172.96,
+    "mnav": 8.516,
+    "premium_pct": 751.6,
     "btc_per_kshares": 0.045778,
-    "corr_30d": 0.5242
+    "corr_30d": 0.5325
   },
-  "last_updated": "2026-12-18T13:43:35Z"
+  "last_updated": "2026-12-19T13:02:22Z"
 }
