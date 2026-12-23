@@ -5,18 +5,6 @@
   "brand_color": "#a855f7",
   "series": [
     {
-      "date": "2025-12-22",
-      "close": 17.32,
-      "market_cap": 15488681876.25,
-      "shares_outstanding": 894265713,
-      "btc_holdings": 4636,
-      "btc_price": 88489.72,
-      "mnav": 37.7553,
-      "premium_pct": 3675.53,
-      "btc_per_kshares": 0.005184,
-      "corr_30d": null
-    },
-    {
       "date": "2025-12-23",
       "close": 16.1,
       "market_cap": 14397678320.44,
@@ -362,7 +350,7 @@
       "mnav": 43.6066,
       "premium_pct": 4260.66,
       "btc_per_kshares": 0.003716,
-      "corr_30d": 0.503
+      "corr_30d": null
     },
     {
       "date": "2026-02-05",
@@ -374,7 +362,7 @@
       "mnav": 42.2613,
       "premium_pct": 4126.13,
       "btc_per_kshares": 0.003716,
-      "corr_30d": 0.5899
+      "corr_30d": 0.5951
     },
     {
       "date": "2026-02-06",
@@ -2083,61 +2071,61 @@
     {
       "date": "2026-09-01",
       "close": 24.0,
-      "market_cap": 2238301680.0,
-      "shares_outstanding": 93262570,
+      "market_cap": 2152402152.0,
+      "shares_outstanding": 89683423,
       "btc_holdings": 5021,
       "btc_price": 77416.44,
-      "mnav": 5.7583,
-      "premium_pct": 475.83,
-      "btc_per_kshares": 0.053837,
+      "mnav": 5.5373,
+      "premium_pct": 453.73,
+      "btc_per_kshares": 0.055986,
       "corr_30d": 0.7707
     },
     {
       "date": "2026-09-02",
       "close": 24.32,
-      "market_cap": 2268145673.94,
-      "shares_outstanding": 93262570,
+      "market_cap": 2181100819.99,
+      "shares_outstanding": 89683423,
       "btc_holdings": 5021,
       "btc_price": 77297.13,
-      "mnav": 5.8441,
-      "premium_pct": 484.41,
-      "btc_per_kshares": 0.053837,
+      "mnav": 5.6198,
+      "premium_pct": 461.98,
+      "btc_per_kshares": 0.055986,
       "corr_30d": 0.7687
     },
     {
       "date": "2026-09-03",
       "close": 26.82,
-      "market_cap": 2501302098.94,
-      "shares_outstanding": 93262570,
+      "market_cap": 2405309377.49,
+      "shares_outstanding": 89683423,
       "btc_holdings": 5021,
       "btc_price": 81264.7,
-      "mnav": 6.1302,
-      "premium_pct": 513.02,
-      "btc_per_kshares": 0.053837,
+      "mnav": 5.8949,
+      "premium_pct": 489.49,
+      "btc_per_kshares": 0.055986,
       "corr_30d": 0.7745
     },
     {
       "date": "2026-09-04",
       "close": 27.14,
-      "market_cap": 2531146092.88,
-      "shares_outstanding": 93262570,
+      "market_cap": 2434008045.48,
+      "shares_outstanding": 89683423,
       "btc_holdings": 5021,
       "btc_price": 79671.26,
-      "mnav": 6.3274,
-      "premium_pct": 532.74,
-      "btc_per_kshares": 0.053837,
+      "mnav": 6.0846,
+      "premium_pct": 508.46,
+      "btc_per_kshares": 0.055986,
       "corr_30d": 0.7605
     },
     {
       "date": "2026-09-08",
       "close": 27.16,
-      "market_cap": 2533011386.97,
-      "shares_outstanding": 93262570,
+      "market_cap": 2435801755.0,
+      "shares_outstanding": 89683423,
       "btc_holdings": 5021,
       "btc_price": 78450.75,
-      "mnav": 6.4306,
-      "premium_pct": 543.06,
-      "btc_per_kshares": 0.053837,
+      "mnav": 6.1838,
+      "premium_pct": 518.38,
+      "btc_per_kshares": 0.055986,
       "corr_30d": 0.7791
     },
     {
@@ -3010,11 +2998,11 @@
       "market_cap": 1212086043.41,
       "shares_outstanding": 128945329,
       "btc_holdings": 5021,
-      "btc_price": 45331.86,
-      "mnav": 5.3252,
-      "premium_pct": 432.52,
+      "btc_price": 44995.41,
+      "mnav": 5.3651,
+      "premium_pct": 436.51,
       "btc_per_kshares": 0.038939,
-      "corr_30d": 0.7713
+      "corr_30d": 0.7696
     }
   ],
   "latest": {
@@ -3023,11 +3011,11 @@
     "market_cap": 1212086043.41,
     "shares_outstanding": 128945329,
     "btc_holdings": 5021,
-    "btc_price": 45331.86,
-    "mnav": 5.3252,
-    "premium_pct": 432.52,
+    "btc_price": 44995.41,
+    "mnav": 5.3651,
+    "premium_pct": 436.51,
     "btc_per_kshares": 0.038939,
-    "corr_30d": 0.7713
+    "corr_30d": 0.7696
   },
-  "last_updated": "2026-12-22T14:52:48Z"
+  "last_updated": "2026-12-23T14:44:17Z"
 }
