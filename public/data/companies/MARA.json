@@ -3010,11 +3010,11 @@
       "market_cap": 1898291411.65,
       "shares_outstanding": 387406403,
       "btc_holdings": 49000,
-      "btc_price": 49518.71,
-      "mnav": 0.7823,
-      "premium_pct": -21.77,
+      "btc_price": 49201.96,
+      "mnav": 0.7874,
+      "premium_pct": -21.26,
       "btc_per_kshares": 0.126482,
-      "corr_30d": 0.6398
+      "corr_30d": 0.6412
     }
   ],
   "latest": {
@@ -3023,11 +3023,11 @@
     "market_cap": 1898291411.65,
     "shares_outstanding": 387406403,
     "btc_holdings": 49000,
-    "btc_price": 49518.71,
-    "mnav": 0.7823,
-    "premium_pct": -21.77,
+    "btc_price": 49201.96,
+    "mnav": 0.7874,
+    "premium_pct": -21.26,
     "btc_per_kshares": 0.126482,
-    "corr_30d": 0.6398
+    "corr_30d": 0.6412
   },
-  "last_updated": "2026-12-25T14:37:45Z"
+  "last_updated": "2026-12-26T14:02:00Z"
 }
