@@ -5,18 +5,6 @@
   "brand_color": "#f97316",
   "series": [
     {
-      "date": "2025-12-31",
-      "close": 151.95,
-      "market_cap": 43965918076.69,
-      "shares_outstanding": 289344646,
-      "btc_holdings": 449900,
-      "btc_price": 87575.05,
-      "mnav": 1.1159,
-      "premium_pct": 11.59,
-      "btc_per_kshares": 1.554893,
-      "corr_30d": null
-    },
-    {
       "date": "2026-01-02",
       "close": 157.16,
       "market_cap": 45473405624.97,
@@ -362,7 +350,7 @@
       "mnav": 1.3707,
       "premium_pct": 37.07,
       "btc_per_kshares": 1.354329,
-      "corr_30d": 0.9128
+      "corr_30d": null
     },
     {
       "date": "2026-02-13",
@@ -374,7 +362,7 @@
       "mnav": 1.436,
       "premium_pct": 43.6,
       "btc_per_kshares": 1.354329,
-      "corr_30d": 0.9161
+      "corr_30d": 0.9157
     },
     {
       "date": "2026-02-17",
@@ -1771,25 +1759,25 @@
     {
       "date": "2026-08-04",
       "close": 97.65,
-      "market_cap": 37519645171.43,
-      "shares_outstanding": 384225751,
+      "market_cap": 35673461938.68,
+      "shares_outstanding": 365319625,
       "btc_holdings": 450200,
       "btc_price": 64062.17,
-      "mnav": 1.3009,
-      "premium_pct": 30.09,
-      "btc_per_kshares": 1.171707,
+      "mnav": 1.2369,
+      "premium_pct": 23.69,
+      "btc_per_kshares": 1.232346,
       "corr_30d": 0.6892
     },
     {
       "date": "2026-08-05",
       "close": 98.37,
-      "market_cap": 37796288181.18,
-      "shares_outstanding": 384225751,
+      "market_cap": 35936492514.63,
+      "shares_outstanding": 365319625,
       "btc_holdings": 450200,
       "btc_price": 64608.71,
-      "mnav": 1.2994,
-      "premium_pct": 29.94,
-      "btc_per_kshares": 1.171707,
+      "mnav": 1.2355,
+      "premium_pct": 23.55,
+      "btc_per_kshares": 1.232346,
       "corr_30d": 0.6787
     },
     {
@@ -3010,24 +2998,36 @@
       "market_cap": 27496226914.37,
       "shares_outstanding": 440503488,
       "btc_holdings": 450200,
-      "btc_price": 50510.06,
-      "mnav": 1.2092,
-      "premium_pct": 20.92,
+      "btc_price": 49962.03,
+      "mnav": 1.2224,
+      "premium_pct": 22.24,
       "btc_per_kshares": 1.022012,
-      "corr_30d": 0.7777
+      "corr_30d": 0.7832
+    },
+    {
+      "date": "2026-12-31",
+      "close": 64.1,
+      "market_cap": 28236272908.65,
+      "shares_outstanding": 440503488,
+      "btc_holdings": 450200,
+      "btc_price": 48911.57,
+      "mnav": 1.2823,
+      "premium_pct": 28.23,
+      "btc_per_kshares": 1.022012,
+      "corr_30d": 0.7854
     }
   ],
   "latest": {
-    "date": "2026-12-30",
-    "close": 62.42,
-    "market_cap": 27496226914.37,
+    "date": "2026-12-31",
+    "close": 64.1,
+    "market_cap": 28236272908.65,
     "shares_outstanding": 440503488,
     "btc_holdings": 450200,
-    "btc_price": 50510.06,
-    "mnav": 1.2092,
-    "premium_pct": 20.92,
+    "btc_price": 48911.57,
+    "mnav": 1.2823,
+    "premium_pct": 28.23,
     "btc_per_kshares": 1.022012,
-    "corr_30d": 0.7777
+    "corr_30d": 0.7854
   },
-  "last_updated": "2026-12-31T15:10:33Z"
+  "last_updated": "2027-01-01T15:41:30Z"
 }

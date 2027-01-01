@@ -5,18 +5,6 @@
   "brand_color": "#ef4444",
   "series": [
     {
-      "date": "2025-12-31",
-      "close": 12.67,
-      "market_cap": 4803524535.76,
-      "shares_outstanding": 379125849,
-      "btc_holdings": 17050,
-      "btc_price": 87575.05,
-      "mnav": 3.217,
-      "premium_pct": 221.7,
-      "btc_per_kshares": 0.044972,
-      "corr_30d": null
-    },
-    {
       "date": "2026-01-02",
       "close": 14.16,
       "market_cap": 5368421963.99,
@@ -362,7 +350,7 @@
       "mnav": 4.7432,
       "premium_pct": 374.32,
       "btc_per_kshares": 0.045183,
-      "corr_30d": 0.7277
+      "corr_30d": null
     },
     {
       "date": "2026-02-13",
@@ -374,7 +362,7 @@
       "mnav": 4.8934,
       "premium_pct": 389.34,
       "btc_per_kshares": 0.045183,
-      "corr_30d": 0.7375
+      "corr_30d": 0.7326
     },
     {
       "date": "2026-02-17",
@@ -3010,24 +2998,36 @@
       "market_cap": 6378127405.0,
       "shares_outstanding": 375183965,
       "btc_holdings": 17175,
-      "btc_price": 50510.06,
-      "mnav": 7.3522,
-      "premium_pct": 635.22,
+      "btc_price": 49962.03,
+      "mnav": 7.4329,
+      "premium_pct": 643.29,
       "btc_per_kshares": 0.045778,
-      "corr_30d": 0.3891
+      "corr_30d": 0.4001
+    },
+    {
+      "date": "2026-12-31",
+      "close": 17.0,
+      "market_cap": 6378127405.0,
+      "shares_outstanding": 375183965,
+      "btc_holdings": 17175,
+      "btc_price": 48911.57,
+      "mnav": 7.5925,
+      "premium_pct": 659.25,
+      "btc_per_kshares": 0.045778,
+      "corr_30d": 0.4
     }
   ],
   "latest": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "close": 17.0,
     "market_cap": 6378127405.0,
     "shares_outstanding": 375183965,
     "btc_holdings": 17175,
-    "btc_price": 50510.06,
-    "mnav": 7.3522,
-    "premium_pct": 635.22,
+    "btc_price": 48911.57,
+    "mnav": 7.5925,
+    "premium_pct": 659.25,
     "btc_per_kshares": 0.045778,
-    "corr_30d": 0.3891
+    "corr_30d": 0.4
   },
-  "last_updated": "2026-12-31T15:10:33Z"
+  "last_updated": "2027-01-01T15:41:30Z"
 }
